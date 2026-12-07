@@ -10,7 +10,7 @@
     const owned = Store.owned().includes(it.id), inCart = Store.cart().includes(it.id);
     const meta = it.type === "webinar" ? "📅 " + when(it.date) : E(it.meta || "");
     return `<article class="card item" style="animation-delay:${i * 0.08}s">
-      <div class="thumb">${it.emoji}<img src="images/${it.id}.jpg" alt="" onerror="this.remove()"></div>
+      <div class="thumb">${it.emoji}<img src="${it.id}.jpg" alt="" onerror="this.remove()"></div>
       <small>${it.type}</small><h3>${E(it.title)}</h3><p>${E(it.desc)}</p><p class="meta">${meta}</p>
       <div class="buy"><span class="price">${inr(it.price)}</span>
       ${owned ? `<a class="btn small" href="dashboard.html">✓ Purchased · Open</a>`
