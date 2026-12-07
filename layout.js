@@ -3,7 +3,7 @@
   const u = Store.user(), E = Store.esc, page = document.body.dataset.page || "";
   const a = (href, p, label) => `<a href="${href}" class="${page === p ? "active" : ""}">${label}</a>`;
   const header = `<header id="header"><nav class="wrap">
-    <a class="logo" href="index.html"><img src="images/logo.png" alt="" onerror="this.style.display='none'">Transform<b>-U</b></a>
+    <a class="logo" href="index.html"><img src="hero.png" alt="" onerror="this.style.display='none'">Transform<b>-U</b></a>
     <button id="menuBtn" aria-label="Menu">☰</button>
     <div class="links" id="links">
       ${a("courses.html","courses","Courses")}${a("webinars.html","webinars","Webinars")}${a("products.html","products","Digital Products")}
